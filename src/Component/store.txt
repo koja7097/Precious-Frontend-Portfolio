@@ -1,0 +1,5 @@
+  <motion.div initial={{opacity: 0, y: 30}} animate={{opacity: 1, y: 0}}>
+      <Box sx={{maxWidth: 400, mx: "auto", mb: "3"}}>
+        <Lottie animationData={codingAnim} style={{width: "100%", height: "auto"}}/>
+      </Box>
+      </motion.div>
